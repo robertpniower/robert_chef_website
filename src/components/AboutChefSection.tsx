@@ -14,7 +14,7 @@ export default function AboutChefSection() {
 
           {/* Chef Portrait */}
           <div className="lg:col-span-5">
-            <div className="relative aspect-[3/4] rounded-2xl bg-stone-300 overflow-hidden shadow-lg border border-stone-300">
+            <div className="relative aspect-3/4 rounded-2xl bg-stone-300 overflow-hidden shadow-lg border border-stone-300">
               <div
                 className="absolute inset-0 bg-cover bg-center"
                 style={{ backgroundImage: `url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80')` }}
@@ -29,12 +29,12 @@ export default function AboutChefSection() {
               <span>Meet Your Culinary Host</span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-4xl text-stone-900">
-              Chef Antoine Laurent — Fine dining without pretense
+            <h2 className="font-heading text-3xl sm:text-4xl text-stone-900">
+              Chef Robert Pniower — Fine dining without pretense
             </h2>
 
             <p className="text-stone-600 text-base leading-relaxed font-light">
-              Trained in Paris and refined in 3-Star Michelin kitchens across San Sebastián and Lyon, Chef Antoine brings technical precision and local organic sourcing right into intimate residential kitchens.
+              Trained in Paris and refined in 1-Star Michelin kitchens across St. Moritz and Lyon, Chef Robert brings technical precision and local organic sourcing right into intimate residential kitchens.
             </p>
 
             <p className="text-stone-600 text-base leading-relaxed font-light">
@@ -60,7 +60,7 @@ export default function AboutChefSection() {
             <div className="pt-4">
               <a
                 href="#booking"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-stone-900 text-stone-50 text-sm font-medium hover:bg-stone-800 transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-sm bg-stone-900 text-stone-50 font-heading uppercase tracking-[0.16em] text-sm font-medium hover:bg-stone-800 transition-all"
               >
                 More about the chef
                 <ArrowRight size={16} />

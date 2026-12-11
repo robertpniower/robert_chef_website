@@ -11,14 +11,14 @@ export default function WhatIsIncludedSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-16">
           <span className="text-xs font-semibold uppercase tracking-widest text-stone-500">Transparent Hospitality</span>
-          <h2 className="font-serif text-3xl sm:text-4xl text-stone-900 mt-2">What's included</h2>
+          <h2 className="font-heading text-3xl sm:text-4xl text-stone-900 mt-2">What's included</h2>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">
 
           {/* Column 1 */}
           <div className="bg-white p-8 rounded-2xl border border-stone-200/80 shadow-xs space-y-4">
-            <div className="inline-flex items-center gap-2 text-stone-900 font-serif text-xl font-medium">
+            <div className="inline-flex items-center gap-2 text-stone-900 font-heading text-xl font-medium">
               <UtensilsCrossed size={20} />
               <h3>Before & During</h3>
             </div>
@@ -44,7 +44,7 @@ export default function WhatIsIncludedSection() {
 
           {/* Column 2 */}
           <div className="bg-white p-8 rounded-2xl border border-stone-200/80 shadow-xs space-y-4">
-            <div className="inline-flex items-center gap-2 text-stone-900 font-serif text-xl font-medium">
+            <div className="inline-flex items-center gap-2 text-stone-900 font-heading text-xl font-medium">
               <Sparkles size={20} />
               <h3>Service & Clean-up</h3>
             </div>

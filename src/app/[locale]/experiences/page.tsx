@@ -33,7 +33,7 @@ export default  function Page() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-xs font-semibold uppercase tracking-widest text-stone-500">Tailored Gastronomy</span>
-          <h2 className="font-serif text-3xl sm:text-4xl text-stone-900 mt-2">Choose your experience</h2>
+          <h2 className="font-heading text-3xl sm:text-4xl text-stone-900 mt-2">Choose your experience</h2>
           <p className="text-stone-600 mt-3 text-base">Select from our signature private event formats or request a custom itinerary.</p>
         </div>
 
@@ -49,7 +49,7 @@ export default  function Page() {
                   style={{ backgroundImage: `url('${exp.image}')` }}
                 />
                 <div className="p-6">
-                  <h3 className="font-serif text-xl font-medium text-stone-900 mb-2">{exp.title}</h3>
+                  <h3 className="font-heading text-xl font-medium text-stone-900 mb-2">{exp.title}</h3>
                   <p className="text-stone-600 text-sm leading-relaxed mb-4">{exp.description}</p>
                 </div>
               </div>

@@ -1,4 +1,6 @@
-"use client"
+"use client";
+
+import Link from 'next/link';
 import React, { useState } from 'react';
 
 export default function SampleMenusSection() {
@@ -6,47 +8,47 @@ export default function SampleMenusSection() {
 
   const menus = [
     {
-      tabLabel: "Menu 01 - Seasonal",
-      title: "Spring Harvest Tasting",
-      subtitle: "5-Course Seasonal Exploration",
+      tabLabel: "Tapas & Sharing",
+      title: "Pica-Pica & Author Tapas",
+      subtitle: "Elevated Catalan Sharing Experience",
       courses: [
-        { title: "Amuse-Bouche", detail: "Wild Garlic Cappuccino & Truffle Butter Crostini" },
-        { title: "First Course", detail: "Pan-Seared Sea Scallops, Cauliflower Silk & Caviar" },
-        { title: "Main Course", detail: "Slow-Roasted Grass-Fed Beef Tenderloin, Morel Reduction" },
-        { title: "Pre-Dessert", detail: "Artisanal Local Goat Cheese with Lavender Honey" },
-        { title: "Dessert", detail: "Deconstructed Dark Chocolate Sphere & Pistachio Cream" }
+        { title: "Aperitiu", detail: "Pan con Tomate with 100% Ibérico de Bellota Ham & Gildas" },
+        { title: "Mariscos", detail: "Wild Mediterranean Sea Gambes de Palamós with Garlic & Chili Oil" },
+        { title: "Clássic Català", detail: "Crispy Iberian Croquetes de Jamón with Truffle Aioli" },
+        { title: "Delicatessen", detail: "Charred Octopus (Pop a la Galaica) on Creamy Potato Parmentier" },
+        { title: "Postre", detail: "Mini Creamy Churros with Single-Origin Dark Chocolate Dip" }
       ],
-      priceNote: "Starting from €110 per guest (Wine pairing optional +€45)",
-      image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80"
+      priceNote: "Starting from €85 per guest (Natural Catalan wine selection +€35)",
+      image: "https://images.unsplash.com/photo-1718912334263-1518476fe9b1?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
-      tabLabel: "Dinner for 6-12",
-      title: "Classic French & Mediterranean",
-      subtitle: "4-Course Elegant Feast",
+      tabLabel: "Mar i Muntanya",
+      title: "Traditional Sea & Mountain Tasting",
+      subtitle: "5-Course Modern Catalan Degustation",
       courses: [
-        { title: "Starter", detail: "Burrata D.O.P with Heirloom Tomatoes & Basil Emulsion" },
-        { title: "Fish Course", detail: "Wild Line-Caught Sea Bass, Fennel Purée & Citrus Vinaigrette" },
-        { title: "Meat Course", detail: "Duck Breast with Roasted Figs and Red Wine Reduction" },
-        { title: "Dessert", detail: "Classic Madagascar Vanilla Bean Crème Brûlée" }
+        { title: "Amuse-Bouche", detail: "Escalivada Tartlet with Anchovies from L'Escala & Smoked Oil" },
+        { title: "First Course", detail: "Suquet de Peix: Red Mullet, Saffron Bisque & Toasted Almond Picada" },
+        { title: "Main Course", detail: "Slow-Cooked Pork Belly & Wild Scallops with Creamy Polenta" },
+        { title: "Pre-Dessert", detail: "Aged Manchego D.O. with Quince Paste (Mel i Mató Inspiration)" },
+        { title: "Dessert", detail: "Modern Crema Catalana with Caramelized Glass Crust & Orange Blossom" }
       ],
-      priceNote: "Starting from €95 per guest (Sommelier selection +€40)",
-      image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80"
+      priceNote: "Starting from €110 per guest (Empordà & Priorat wine pairing +€45)",
+      image: "https://images.unsplash.com/photo-1630175860333-5131bda75071?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
-      tabLabel: "Celebration",
-      title: "Grand Tasting Experience",
-      subtitle: "7-Course Luxe Celebration",
+      tabLabel: "Iberian Feast",
+      title: "Gran Fiesta Gastronómica",
+      subtitle: "6-Course Deluxe Spanish Celebration",
       courses: [
-        { title: "Welcome Drink", detail: "Champagne Toast paired with Oysters & Lemon Pearls" },
-        { title: "Appetizer", detail: "Lobster Bisque with Tarragon Foam" },
-        { title: "Pasta Course", detail: "Handmade Tagliolini with Fresh Black Winter Truffle" },
-        { title: "Palate Cleanser", detail: "Lemon Herb Sorbet" },
-        { title: "Main Course", detail: "Dry-Aged Wagyu Steak with Roasted Bone Marrow" },
-        { title: "Cheese", detail: "Selected French Aged Cheeses with Fig Chutney" },
-        { title: "Dessert", detail: "Grand Marnier Soufflé with Hazelnut Gelato" }
+        { title: "Welcome Drink", detail: "Gran Reserva Cava paired with Cantabrian Sea Anchovies & Olives" },
+        { title: "Entrante", detail: "Salmorejo Cordobés with Crispy Jamón & Quail Egg" },
+        { title: "Arroz", detail: "Wood-Fired Socarrat Seafood Paella with Wild Red Prawns & Aioli" },
+        { title: "Carne", detail: "Charcoal-Grilled Iberian Pork Presa with Roasted Calçot Onions" },
+        { title: "Quesos", detail: "Artisanal Spanish Cheese Board with Fig Chutney & Rosemary Nuts" },
+        { title: "Postre", detail: "Deconstructed Torrija with Caramelized Brioche & Vanilla Ice Cream" }
       ],
-      priceNote: "Starting from €150 per guest (Full wine pairing included)",
-      image: "https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80"
+      priceNote: "Starting from €135 per guest (Sommelier Somontano & Rioja pairing included)",
+      image: "https://images.unsplash.com/photo-1630175860333-5131bda75071?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     }
   ];
 
@@ -55,7 +57,7 @@ export default function SampleMenusSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12">
           <span className="text-xs font-semibold uppercase tracking-widest text-stone-500">Gastronomic Curations</span>
-          <h2 className="font-serif text-3xl sm:text-4xl text-stone-900 mt-2">Sample menus</h2>
+          <h2 className="font-script text-6xl sm:text-7xl font-normal normal-case tracking-normal text-stone-900 mt-2">Sample menus</h2>
         </div>
 
         {/* Tab Pills */}
@@ -80,7 +82,7 @@ export default function SampleMenusSection() {
           <div className="lg:col-span-7 space-y-6">
             <div>
               <span className="text-xs text-stone-500 uppercase tracking-widest font-semibold">{menus[activeTab].subtitle}</span>
-              <h3 className="font-serif text-2xl sm:text-3xl text-stone-900 mt-1">{menus[activeTab].title}</h3>
+              <h3 className="font-heading text-2xl sm:text-3xl text-stone-900 mt-1">{menus[activeTab].title}</h3>
             </div>
 
             <div className="space-y-4 pt-2 border-t border-stone-100">
@@ -94,15 +96,15 @@ export default function SampleMenusSection() {
 
             <div className="pt-4 border-t border-stone-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <span className="text-xs text-stone-500 italic">{menus[activeTab].priceNote}</span>
-              <a href="#booking" className="px-5 py-2.5 rounded-full bg-stone-900 text-stone-50 text-xs font-medium hover:bg-stone-800 transition-all text-center">
+              <Link href="/booking" className="px-5 py-2.5 rounded-sm bg-stone-900 text-stone-50 font-heading uppercase tracking-[0.16em] text-xs font-medium hover:bg-stone-800 transition-all text-center">
                 Request custom menu
-              </a>
+              </Link>
             </div>
           </div>
 
           <div className="lg:col-span-5">
             <div
-              className="aspect-[4/3] rounded-xl bg-stone-200 bg-cover bg-center border border-stone-200 shadow-inner"
+              className="aspect-4/3 rounded-xl bg-stone-200 bg-cover bg-center border border-stone-200 shadow-inner transition-all duration-500"
               style={{ backgroundImage: `url('${menus[activeTab].image}')` }}
             />
           </div>

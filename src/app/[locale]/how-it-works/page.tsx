@@ -40,7 +40,7 @@ export default function HowItWorksSection() {
           <span className="text-xs font-semibold uppercase tracking-widest text-stone-500">
             Effortless Hosting
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl text-stone-900 mt-2">
+          <h2 className="font-heading text-3xl sm:text-4xl text-stone-900 mt-2">
             How it works
           </h2>
         </div>
@@ -51,10 +51,10 @@ export default function HowItWorksSection() {
               key={idx}
               className="relative p-6 rounded-xl bg-white border border-stone-200/70 shadow-xs"
             >
-              <div className="w-12 h-12 rounded-full bg-stone-900 text-stone-50 flex items-center justify-center font-serif text-lg font-bold mb-4">
+              <div className="w-12 h-12 rounded-full bg-stone-900 text-stone-50 flex items-center justify-center font-heading text-lg font-bold mb-4">
                 {step.num}
               </div>
-              <h3 className="font-serif text-lg font-medium text-stone-900 mb-2">
+              <h3 className="font-heading text-lg font-medium text-stone-900 mb-2">
                 {step.title}
               </h3>
               <p className="text-stone-600 text-sm leading-relaxed">
@@ -96,7 +96,7 @@ export function AboutChefSection() {
               <span>Meet Your Culinary Host</span>
             </div>
 
-            <h2 className="font-serif text-3xl sm:text-4xl text-stone-900">
+            <h2 className="font-heading text-3xl sm:text-4xl text-stone-900">
               Chef Antoine Laurent — Fine dining without pretense
             </h2>
 
@@ -132,7 +132,7 @@ export function AboutChefSection() {
             <div className="pt-4">
               <a
                 href="#booking"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-stone-900 text-stone-50 text-sm font-medium hover:bg-stone-800 transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-sm bg-stone-900 text-stone-50 font-heading uppercase tracking-[0.16em] text-sm font-medium hover:bg-stone-800 transition-all"
               >
                 More about the chef
                 <ArrowRight size={16} />

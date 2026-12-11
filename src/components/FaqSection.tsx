@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import React, { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
@@ -8,33 +8,33 @@ export default function FaqSection() {
 
   const faqs = [
     {
-      q: "What equipment do you need in my kitchen?",
-      a: "We adapt to most standard residential kitchens. A working stovetop, oven, and basic refrigerator space are sufficient. We bring specialized cookware, plating gear, and cutlery."
+      q: "What does a private chef cost?",
+      a: "Our multi-course tasting menus start from €85 to €135 per guest, depending on the selected curation (such as Tapas, Mar i Muntanya, or an Iberian Feast). This transparent pricing covers all ingredient sourcing, on-site cooking, plating, and a pristine kitchen cleanup. Optional wine or sommelier pairings are available upon request."
     },
     {
-      q: "What location area do you cover?",
-      a: "We primarily serve the greater metropolitan area and surrounding coastal villas. Travel to outer regions can be arranged upon request."
+      q: "How many guests do you cook for?",
+      a: "We specialize in intimate gatherings starting from 2 guests (such as romantic anniversary dinners) up to 20+ guests for private celebrations, family milestones, or luxury villa gatherings."
     },
     {
-      q: "Can you accommodate strict dietary allergies?",
-      a: "Absolutely. During our menu planning phase, we note all allergies (gluten-free, nut-free, dairy-free, vegan) and create tailored course alternatives."
+      q: "Which areas do you cover?",
+      a: "We primarily serve Barcelona city, the surrounding metropolitan area, and coastal regions (including Sitges, the Maresme coast, and the Costa Brava). Travel to further destinations can be arranged upon request."
     },
     {
-      q: "What is your cancellation and deposit policy?",
-      a: "A 30% deposit secures your date. Full refunds are granted for cancellations made up to 7 days prior to your scheduled event."
+      q: "How far ahead should I book, and how is the date confirmed?",
+      a: "We recommend booking at least 1 to 2 weeks in advance to secure your preferred date, though last-minute availability can occasionally be accommodated. Your date is officially secured upon agreeing to the custom menu and settling a standard 30% deposit."
     },
     {
-      q: "What is the minimum guest size?",
-      a: "Our intimate dining experiences start from 2 guests (such as romantic celebrations) up to 20+ guests for private parties."
+      q: "Can you cook for allergies, children or vegetarians?",
+      a: "Absolutely. During our menu planning phase, we carefully account for all dietary restrictions, severe allergies (gluten-free, nut-free, dairy-free), vegetarian/vegan preferences, and can prepare tailored children's menus so every guest enjoys a flawless meal."
     }
   ];
 
   return (
-    <section id="faq" className="py-20 bg-stone-100/60 border-b border-stone-200/60">
+    <section id="faq" className="py-20 bg-stone-100/60 border-b border-stone-200/60 scroll-mt-28">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <span className="text-xs font-semibold uppercase tracking-widest text-stone-500">Clarifications</span>
-          <h2 className="font-serif text-3xl sm:text-4xl text-stone-900 mt-2">Questions</h2>
+          <h2 className="font-heading text-3xl sm:text-4xl text-stone-900 mt-2">Good to know</h2>
+          <span className="text-lg font-semibold uppercase tracking-widest text-stone-500">Hiring a private chef in Barcelona</span>
         </div>
 
         <div className="space-y-4">
@@ -42,9 +42,9 @@ export default function FaqSection() {
             <div key={idx} className="bg-white rounded-xl border border-stone-200/80 overflow-hidden">
               <button
                 onClick={() => setOpenIndex(openIndex === idx ? -1 : idx)}
-                className="w-full text-left p-6 flex justify-between items-center gap-4 hover:bg-stone-50/50 transition-colors"
+                className="w-full text-left p-6 flex justify-between items-center gap-4 hover:bg-stone-50/50 transition-colors cursor-pointer"
               >
-                <span className="font-serif text-lg text-stone-900 font-medium">{faq.q}</span>
+                <span className="font-heading text-lg text-stone-900 font-medium">{faq.q}</span>
                 <ChevronDown
                   size={20}
                   className={`text-stone-500 transition-transform duration-300 shrink-0 ${openIndex === idx ? 'rotate-180' : ''}`}

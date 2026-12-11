@@ -4,6 +4,7 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import NavBar from '@/components/NavBar';
 import Footer from '@/components/Footer';
+import { fontVariables } from '../fonts';
 
 export const instant = false;
 
@@ -23,8 +24,8 @@ export default async function LocaleLayout({
   const messages = await getMessages({ locale });
 
   return (
-    <html lang={locale}>
-      <body className="min-h-screen bg-stone-50 font-sans antialiased text-stone-900">
+    <html lang={locale} className={fontVariables}>
+      <body className="min-h-screen bg-stone-50 font-body antialiased text-stone-900">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <NavBar />
           {children}

@@ -32,7 +32,7 @@ export default function Page() {
           {/* Left Details */}
           <div className="lg:col-span-5 space-y-6">
             <span className="text-xs font-semibold uppercase tracking-widest text-stone-500">Reservations</span>
-            <h2 className="font-serif text-3xl sm:text-4xl text-stone-900">Request your date</h2>
+            <h2 className="font-heading text-3xl sm:text-4xl text-stone-900">Request your date</h2>
             <p className="text-stone-600 text-base font-light leading-relaxed">
               Fill out your preliminary event details. We will confirm date availability and contact you within 24 hours to discuss custom menu ideas.
             </p>
@@ -152,7 +152,7 @@ export default function Page() {
 
               <button
                 type="submit"
-                className="w-full py-4 rounded-full bg-stone-900 text-stone-50 text-sm font-semibold hover:bg-stone-800 transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full py-4 rounded-sm bg-stone-900 text-stone-50 font-heading uppercase tracking-[0.16em] text-sm font-semibold hover:bg-stone-800 transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Send size={16} />
                 Send availability request

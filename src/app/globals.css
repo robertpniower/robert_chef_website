@@ -1,26 +1,69 @@
 @import "tailwindcss";
 
+/*
+  Mar i Muntanya brand (Segell direction).
+  The existing stone-* and amber-* classes are remapped to the brand palette,
+  so every page and component picks it up without changing its class names.
+*/
+@theme {
+  --color-stone-50: #faf9f6;   /* off-white: main background */
+  --color-stone-100: #f1efea;  /* soft panel */
+  --color-stone-200: #e4e1d9;  /* borders */
+  --color-stone-300: #d3cfc5;
+  --color-stone-400: #8e8d83;  /* icons, placeholders */
+  --color-stone-500: #5b5a50;  /* muted text */
+  --color-stone-600: #4a4b43;  /* body text */
+  --color-stone-700: #3c423b;
+  --color-stone-800: #38463b;  /* hover for pine */
+  --color-stone-900: #2d3a2e;  /* pine: logo, headings, buttons */
+  --color-stone-950: #1e2620;  /* ink: footer */
+
+  /* clay, darkened so small icons and stars stay visible on off-white */
+  --color-amber-600: #ad7a4f;
+  --color-amber-700: #96653d;
+
+  /* sea blue, used for focus rings */
+  --color-sea: #355f7c;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #faf9f6;
+  --foreground: #1e2620;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-body: var(--font-caslon), Georgia, "Times New Roman", serif;
+  --font-heading: var(--font-josefin), "Helvetica Neue", Arial, sans-serif;
+  --font-script: var(--font-qwitcher), cursive;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+}
+
+@layer base {
+  /* Headings: Josefin Sans, capitals, spaced (brand style guide) */
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+  h1 {
+    letter-spacing: 0.08em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-sea);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: #d3cfc5;
+    color: #1e2620;
+  }
 }
